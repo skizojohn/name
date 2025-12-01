@@ -1,0 +1,6 @@
+# Ejemplo N-Quads siguiendo W3C
+<http://example.org/#spiderman> <http://www.perceive.net/schemas/relationship/enemyOf> <http://example.org/#green-goblin> <http://example.org/graphs/spiderman> .
+_:alice <http://xmlns.com/foaf/0.1/knows> _:bob <http://example.org/graph/friends> .
+<http://example.org/person/John> <http://schema.org/name> "John Alexander Suarez" <http://example.org/graph/people> .
+<http://example.org/person/John> <http://schema.org/jobTitle> "Junior Engineer" <http://example.org/graph/jobs> .
+<http://example.org/person/John> <http://schema.org/location> "Madrid" <http://example.org/graph/locations> .
